@@ -1,0 +1,204 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+scroll-behavior: smooth;
+}
+
+body{
+    font-family: sans-serif;
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+header{
+    display: flex;
+    min-height: 70px;
+    background-color:blueviolet;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.logo img{
+    height: 50px;
+    margin-right: 10px;
+}
+
+nav a{
+    font-weight: 600;
+    padding-right: 10px;
+}
+nav a:hover{
+    color: gold;
+}
+
+#Nuestros-Pendones{
+    background-color: rgb(133, 8, 8);
+    color: white;
+    text-align: center;
+}
+
+#Nuestros-Pendones .container{
+   padding: 35px 0px;
+}
+
+#Nuestros-Pendones .carta{
+    background-position: center center;
+    background-size: cover;
+    padding: 50px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#Nuestros-Pendones .Trabajos{
+    display: flex;
+}
+
+
+button{
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    color:white;
+    background-color: blueviolet;
+}
+
+button:hover{
+    background-color: rgb(101,33,165);
+   
+}
+
+.carta:first-child{
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Gigantografias.png");
+}
+
+.carta:nth-child(2){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Vinil.jpg");
+}
+
+.carta:nth-child(3){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Imantado.jpg");
+}
+
+.carta:nth-child(4){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Celtex.jpg");
+}
+
+.carta:nth-child(5){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Modulos.jpg");
+}
+
+#Gigante{
+    background-color: rgb(133, 8, 8);
+    color: white;
+    text-align: center;
+}
+
+#Gigante .container{
+   padding: 50px 0px;
+}
+
+#Gigante .Carta{
+    background-position: center center;
+    background-size: cover;
+    padding: 50px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#Gigante .Contenedor{
+    display: flex;
+}
+
+.Carta:first-child{
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Parantes.jpg");
+}
+
+.Carta:nth-child(2){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Roll-Screen.jpg");
+}
+.Carta:nth-child(3){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Mini\ Roll\ Screen.jpg");
+}
+
+.Carta:nth-child(4){
+    background-image: linear-gradient(
+            0deg,
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        )
+        ,url("media/Gigantografias/Mochilas.jpg");
+}
+
+footer{
+    background-color: rgb(230, 230, 230);
+}
+
+footer p{
+    margin: 0;
+    padding: 12px;
+    color: rgb(100, 100, 100);
+}
+
+footer{
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
